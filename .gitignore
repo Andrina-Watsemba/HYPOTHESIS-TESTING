@@ -1,0 +1,7 @@
+# Ignore local dataset files
+# This dataset is for analysis and should not be committed.
+diamonds_new.csv
+
+# Ignore Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
